@@ -267,10 +267,10 @@ class _ResourceSettingsScreenState extends State<ResourceSettingsScreen> {
                         : (value) => setState(() => _interval = value.round()),
                   ),
                   const SizedBox(height: 16),
-                  if (store.canDownload)
+                  if (widget.store.canDownload)
                     _count('同时下载数量', _downloads, (value) => _downloads = value),
                   const SizedBox(height: 12),
-                  if (store.canDownload)
+                  if (widget.store.canDownload)
                     SwitchListTile(
                     contentPadding: EdgeInsets.zero,
                     value: _folders,
